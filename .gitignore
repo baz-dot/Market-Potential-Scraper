@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+dataeye_cookies.json
+
+# Logs
+*.log
+
+# Data files (too large for git)
+dataeye_results_*.json
+raw_data_*.json
+debug_*.json
+test_result_*.json
+
+# Generated reports (can be regenerated)
+*.xlsx
+
+# Directories with captured/generated data
+captured_data/
+pending_data/
+result/
+screenshots/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Windows
+nul
+Thumbs.db
+Desktop.ini
+
+# Claude Code
+.claude/

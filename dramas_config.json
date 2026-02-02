@@ -1,0 +1,75 @@
+{
+  "dramas": [
+    {
+      "name": "苏小姐，你老公掉了",
+      "publisher": "百川中文"
+    },
+    {
+      "name": "夫人超会，清冷傅总又哭了",
+      "publisher": "百川中文"
+    },
+    {
+      "name": "我是你家老祖宗",
+      "publisher": "酷匠"
+    },
+    {
+      "name": "真千金她是学霸",
+      "publisher": "刚刚好"
+    },
+    {
+      "name": "高手下山，我不当赘婿",
+      "publisher": "萤火悦动"
+    },
+    {
+      "name": "别惹掌公主，她是超级女儿奴",
+      "publisher": "西瓜创想"
+    },
+    {
+      "name": "渐入佳婚",
+      "publisher": "成都花花家"
+    },
+    {
+      "name": "萌宝出击冷面爹地哪里逃",
+      "publisher": "酷匠"
+    },
+    {
+      "name": "不做菟丝花后我万丈光芒",
+      "publisher": "刚刚好"
+    },
+    {
+      "name": "伤疤之下又添新痕",
+      "publisher": "刚刚好"
+    },
+    {
+      "name": "娶妻就变强：且看我横扫北蛮",
+      "publisher": "刚刚好"
+    },
+    {
+      "name": "七岁高考状元一鸣惊人",
+      "publisher": "上海七猫"
+    },
+    {
+      "name": "金仙下凡，从治好哑巴妻子开始",
+      "publisher": "西安文无"
+    },
+    {
+      "name": "叔不知",
+      "publisher": "Ppeach"
+    },
+    {
+      "name": "傅先生你的儿子是黑客",
+      "publisher": "极剧"
+    }
+  ],
+  "settings": {
+    "recent_days": 30,
+    "lifecycle_days": 730,
+    "output_path": "./reports/",
+    "heat_score_weights": {
+      "recent_30d_impressions": 0.4,
+      "total_2y_impressions": 0.3,
+      "lifecycle_days": 0.2,
+      "publisher_count": 0.1
+    }
+  }
+}
